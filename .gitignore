@@ -1,0 +1,9 @@
+# Arduino
+*.elf
+*.hex
+*.bin
+
+# Proteus
+*.pdsbak
+*.workspace
+*.pwi
